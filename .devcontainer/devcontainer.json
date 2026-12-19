@@ -1,0 +1,31 @@
+{
+  "name": "Open SaaS — zero-cost development",
+  "forwardPorts": [
+    3000,
+    3001,
+    4321
+  ],
+  "portsAttributes": {
+    "3000": {
+      "label": "Wasp client",
+      "onAutoForward": "notify"
+    },
+    "3001": {
+      "label": "Wasp server",
+      "onAutoForward": "notify"
+    },
+    "4321": {
+      "label": "Prototype preview",
+      "onAutoForward": "openBrowser"
+    }
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "dbaeumer.vscode-eslint",
+        "esbenp.prettier-vscode",
+        "bradlc.vscode-tailwindcss"
+      ]
+    }
+  }
+}
